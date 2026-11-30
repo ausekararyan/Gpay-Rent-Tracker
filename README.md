@@ -6,7 +6,7 @@ A pixel-perfect, interactive clone of **Google Pay** featuring an innovative **G
 
 ## 🌟 Key Features
 
-### 1. 🏠 Generative UI PG Rent Orbit Tracker (1.0 – 10.0 Spectrum)
+### 1. 🏠 Generative UI PG Rent Tracker (1.0 – 10.0 Spectrum)
 Accessible directly from **Transaction History** via the **Gen AI Initiator Card**:
 - **Continuous Metaphor Spectrum Slider (1.0 to 10.0)**: Smooth fractional blending across 10 distinct physical/visual metaphors:
   - **1.0 The Switches**: Modular electrical switches with glowing toggles and sparks.
